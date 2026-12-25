@@ -1,6 +1,6 @@
 # <img src="icon.png" width="48" alt="" align="center"> LeoPhim cho Android TV
 
-App xem phim cho Android TV / Google TV (Android 8 trở lên). Phiên bản 1.0.0.
+App xem phim cho Android TV / Google TV (Android 8 trở lên). Phiên bản 1.1.0.
 
 Link tải bản mới nhất (bấm nút ở góc ô để sao chép):
 
@@ -62,7 +62,7 @@ Tải bản mới từ link trên và cài đè, không cần gỡ bản cũ. L�
 
 ## Tìm phim
 
-Gõ bằng bàn phím trên màn hình, không cần dấu. Muốn dùng bàn phím của tivi, chọn **Bàn phím tivi, giọng nói**. Có nhập được bằng giọng nói hay không tuỳ bàn phím của tivi.
+Gõ bằng bàn phím trên màn hình, không cần dấu. Chỉ cần vài chữ đầu, ví dụ `vst` cho Vua Sư Tử: tên phim hiện ngay trên bàn phím, bấm **Lên** để chọn rồi **OK** để mở phim. Muốn dùng bàn phím của tivi, chọn **Bàn phím tivi, giọng nói**. Có nhập được bằng giọng nói hay không tuỳ bàn phím của tivi.
 
 ## Lỗi thường gặp
 
