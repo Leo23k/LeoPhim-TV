@@ -1,6 +1,6 @@
 # <img src="icon.png" width="48" alt="" align="center"> LeoPhim cho Android TV
 
-App xem phim bằng điều khiển cho Android TV / Google TV (Android 8 trở lên). Phiên bản 1.0.0.
+App xem phim cho Android TV / Google TV (Android 8 trở lên). Phiên bản 1.0.0.
 
 Link tải bản mới nhất (bấm nút ở góc ô để sao chép):
 
